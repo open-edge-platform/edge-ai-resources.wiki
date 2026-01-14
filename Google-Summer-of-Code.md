@@ -32,7 +32,7 @@ The proposal must be uploaded to the GSoC website **during the GSoC contributor 
 
 ## Project ideas for 2026
 
-All project ideas for 2026 can be found [[here|Project ideas for 2026]].
+Soon.
 
 ## Contact us
 
