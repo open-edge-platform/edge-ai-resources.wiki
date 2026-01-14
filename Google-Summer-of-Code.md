@@ -1,5 +1,9 @@
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
+## Announcements
+
+Please subscribe [this discussion](https://github.com/orgs/open-edge-platform/discussions/2) and check it regularly for important announcements. 
+
 ## Application Template
 
 Your application should consist of the following parts:
