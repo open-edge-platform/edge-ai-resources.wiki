@@ -19,7 +19,7 @@ Your application should consist of the following parts:
     2. Your university/current enrollment
     3. The timezone you live/work in
     4. Short bio
-    5. Your experience in programming (especially C++ and Python)
+    5. Your experience in programming
     6. Your experience in technologies required for the project
 2. About the project
     1. What is your choice?
