@@ -64,3 +64,33 @@ Na Cui
 
 **Difficulty:**
 Medium to hard
+
+### 4. Visualizing Intel Hardware Utilization for Edge AI Workloads
+
+**Short description:**
+Efficient edge deployment on Intel architecture requires deep insight into hardware utilization to correlate edge AI workload behavior with system performance metrics (CPU/GPU/NPU/IPUs, memory, power, etc.). This project will create a web-based dashboard using React that visualizes real-time and post-hoc performance telemetry from Intel hardware during AI workloads tests. The solution will allow practitioners, researchers, and developers to intuitively explore performance data, spot hardware bottlenecks, and make informed optimization decisions — all with a modern UI grounded in live graphs, heatmaps, and interactive timelines. A dedicated UI will:
+
+* Showcase Intel HW capabilities for OEMs/ODMs/ISVs during events & presentations
+* Boost accessibility of performance data for non-expert users and domain specialists
+* Facilitate comparisons across runs, models, and configuration settings
+
+This aligns with the Open Edge Platform ecosystem’s goal of simplifying workload optimization and performance insights across Intel architectures.
+
+**Expected outcomes:**
+* A survey of existing visualization techniques for HW utilization
+* Design & implement a responsive UI using React to present performance metrics from Intel CPUs/GPUs/NPUs/IPUs during Edge AI workload testing
+* Integrate real-time data visualization for key hardware performance counters (utilization %, clock speed, memory throughput, temperature, power draw)
+
+**Skills required/preferred:**
+* Required: React, TypeScript, REST/Socket APIs, UI design fundamentals, keen eye for design and aesthetics
+* Preferred: Familiarity with performance counters and telemetry, basic knowledge of benchmarking workflows, UI data visualization libraries (e.g., D3, Recharts)
+* Bonus: Understanding of hardware profiling metrics
+
+**Mentors:**
+[Wiktoria Kalisz](https://github.com/KaliszWiktoria), [Pawel Zak](https://github.com/p-zak), [Jacek Jankowski](https://github.com/grey-eminence)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
