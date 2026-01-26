@@ -24,3 +24,43 @@ Deploying Intel Edge AI Suites (Metro AI, Manufacturing AI, Retail AI, Robotics 
 
 **Difficulty:**
 Medium
+
+### 2. AVX2-Accelerated Collision Detection for Real-Time MPC in Humanoid Robotics
+
+**Short description:**
+In complex robotics tasks like humanoid mobile manipulation, real-time collision detection is the primary computational bottleneck for Model Predictive Control (MPC). The OCS2 (Optimal Control for Switched Systems) library currently relies on scalar computations that do not fully leverage modern CPU architectures. In this task, we will implement AVX2 SIMD (Single Instruction, Multiple Data) acceleration for the collision detection pipeline within OCS2. By vectorizing distance queries and primitive-based checks (e.g., sphere-to-capsule or box-to-box), we aim to achieve a significant speedup in the control loop. This optimization will allow humanoid platforms to compute safer, more fluid trajectories in cluttered environments with lower latency.
+
+**Expected outcomes:**
+A high-performance collision detection module integrated into OCS2 using AVX2 intrinsic, showing measurable reduction in MPC solve times for humanoid manipulation.
+
+**Skills required/preferred:**
+Advanced C++, familiarity with AVX2 SIMD intrinsic, understanding of collision detection algorithms (e.g., GJK, SAT), and basic knowledge of Model Predictive Control (MPC).
+
+**Mentors:**
+[Xian Wu](https://github.com/xwu2intel)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+### 3. Optimize a VLA model for embodied intelligence
+
+**Short description:**
+The goal of this project is to optimize Vision-Language-Action (VLA) models, which are designed for robotic control, e.g. GR00T, PI0.5, etc, to achieve high-performance, real-time inference on Intel integrated Graphics Processing Units (iGPUs) . This involves a deep technical dive into the full inference pipeline, with a focus on Intel's OpenVINO toolkit and the oneAPI Deep Neural Network Library (oneDNN), even the hardware-specific features. The outcome is clearly to speedup the deployment of embodied intelligence systems on Intel Architecture (IA).
+
+**Expected outcomes:**
+By optimizing a specific VLA model on Intel iGPU, figure out the bottle neck of AI enabling on IA, implement optimized kernels, and summarize the methodology for the portability of optimizations.
+
+**Skills required/preferred:**
+Understanding of graphics pipelines (GPU programming is a plus), DL basics, robotics
+
+**Mentors:**
+Na Cui
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
