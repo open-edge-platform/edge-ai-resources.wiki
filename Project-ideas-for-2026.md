@@ -145,3 +145,25 @@ Go programming, RPM package management, shell scripting, Docker, Linux system ad
 
 **Difficulty:**
 Medium
+
+### 7. AI-Powered Diagnostic Agent for edge devices
+
+**Short description:**
+When Edge AI deployments fail in the field, developers face a challenging debugging process—manually sifting through kernel logs, hardware diagnostics, and system journals to identify root causes. This project creates a command-line diagnostic agent for Edge Microvisor Toolkit (EMT) that brings AI-assisted troubleshooting directly to the edge device. The agent collects system, kernel, and hardware logs locally and uses on-device LLMs to provide log summarization, natural language Q&A, and root cause analysis—all without sending sensitive data off the device. By integrating with a knowledge base of known issues and solutions, the tool can match symptoms to documented fixes and suggest actionable remediation steps. The extensible architecture allows teams to add custom diagnostic checks and connect to issue trackers like GitHub Issues, building institutional knowledge over time.
+
+**Expected outcomes:**
+* CLI diagnostic agent running natively on EMT
+* Automated log collection and analysis (system, kernel, hardware)
+* On-device LLM-powered summarization, Q&A, and root cause recommendations
+* Knowledge base integration for matching issues to known solutions
+* Plugin architecture for custom diagnostic checks and swappable AI models
+* Issue tracker integration (e.g., GitHub Issues) for knowledge capture
+
+**Skills required/preferred:**
+Python, Linux system debugging, LLM experience (Llama, DistilBERT), LangChain framework
+
+**Mentors:** [Lishan Liu](https://github.com/liulis-sg), Peng Andy
+
+**Size of project:** 320 hours
+
+**Difficulty:** Medium
