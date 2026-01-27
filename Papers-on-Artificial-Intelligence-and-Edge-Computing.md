@@ -1,4 +1,4 @@
-Here are papers on artificial intelligence, machine learning, and edge computing related to Open Edge Platform, Intel processors, and related technology:
+Here are papers on artificial intelligence, machine learning, edge computing, Open Edge Platform, Intel processors, and related technology:
 
 * [Generate Optimized Edge Stacks with the Edge Microvisor
 Toolkit & OS Image Composer](https://dl.acm.org/doi/10.1145/3769102.3774374), by Mats Agerstam
