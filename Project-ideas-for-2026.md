@@ -120,3 +120,28 @@ This aligns with the Open Edge Platform ecosystem’s goal of enabling workload 
 
 **Difficulty:**
 Medium
+
+### 6. System Migration Tool for Enterprise Linux
+
+**Short description:**
+Developers building Edge AI solutions often prototype on Edge Microvisor Toolkit (EMT) then need to deploy to production environments running enterprise Linux distributions (RHEL, SUSE, CentOS, Fedora). Today, recreating an EMT environment on a different RPM-based OS requires manually tracking packages, exporting Docker containers, and reconfiguring system settings, a tedious and error-prone process. This project creates a CLI tool that captures a complete EMT system setup and generates portable migration scripts for target distributions. The tool analyzes installed packages, Docker images, and configurations, then produces re-runnable scripts with cross-distro package mapping and recovery logic. By automating the "works on EMT, deploy anywhere" workflow, this project enables ISVs and solution builders to develop Edge AI Suites on EMT and confidently deploy to their customers' diverse infrastructure.
+
+**Expected outcomes:**
+* CLI tool that captures EMT system state (packages, Docker images, configurations)
+* Cross-distribution package mapping for RHEL, SUSE, CentOS, Fedora
+* Generated shell scripts for reproducible deployment on target systems
+* Docker image export/import automation
+* Incremental update and validation capabilities
+* Error recovery with resume-from-failure support
+
+**Skills required/preferred:**
+Go programming, RPM package management, shell scripting, Docker, Linux system administration
+
+**Mentors:**
+[Yock Gen Mah](https://github.com/yockgen), [Lishan Liu](https://github.com/liulis-sg)
+
+**Size of project:**
+250 hours 
+
+**Difficulty:**
+Medium
