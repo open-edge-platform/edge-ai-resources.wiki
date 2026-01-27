@@ -94,3 +94,29 @@ This aligns with the Open Edge Platform ecosystem’s goal of simplifying worklo
 
 **Difficulty:**
 Medium
+
+### 5. Scenescape tracking function optimization for ultra high density scenes
+
+**Short description:**
+Intel SceneScape as an Open Edge Platform component, makes writing applications based on sensor data faster, easier and better by reaching beyond vision-based AI to realize spatial awareness through contextualization of multimodal sensor data in a common reference frame. It provides a collection of microservices, tools and supporting containers to quickly move from single sensor analytics to a multimodal aggregated scene view. The challenge is to implement fluent object tracking and analytics without lost tracks in ultra high density scenes.
+
+This aligns with the Open Edge Platform ecosystem’s goal of enabling workload optimization and performance insights across Intel architectures.
+
+**Expected outcomes:**
+* Implement new tracking micro-service for 1000+ objects tracking on one scene without lost tracks in multi-camera environment
+* Integrate new micro-service with Scenescape solution on github CI/CD
+* Enable tests and perform full validation cycle to prove quality of the delivered micro-service and full Scenescape solution
+
+**Skills required/preferred:**
+* Required: REST/Socket APIs, C/C++ & Python
+* Preferred: Familiarity with performance counters and telemetry, basic knowledge of benchmarking workflows
+* Bonus: Understanding of hardware profiling metrics
+
+**Mentors:**
+[Tomasz Dorau](https://github.com/tdorauintc), [Lukasz Talarczyk](https://github.com/ltalarcz)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
