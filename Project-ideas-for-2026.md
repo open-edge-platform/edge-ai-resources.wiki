@@ -170,3 +170,67 @@ Python, Linux system debugging, LLM experience (Llama, DistilBERT), LangChain fr
 
 **Difficulty:** 
 Medium
+
+### 8. Auto-Labeling "Data Factory" & Edge Training Integration 
+
+**Short description:**
+Our prompt framework (under development, soon to be open sourced) currently excels at allowing users to detect objects instantly using Zero-Shot foundation models. However, while these models are powerful, they can be computationally expensive for large-scale, 24/7 deployment on resource-constrained edge hardware. Conversely, efficient supervised models (like YOLO or MobileNet) are perfect for the edge but require thousands of labeled images and weeks of manual effort to train. 
+
+This project will introduce a "Cold Start" Data Factory capability to the framework. This new feature allows users to leverage the powerful zero-shot capabilities of our prompt framework not just for live inference, but as a "Teacher" to automatically generate high-quality labeled datasets for efficient "Student" models. 
+
+By adding this capability, our Prompt framework will become a critical upstream tool that feeds into mature training ecosystems. The contributor will implement a workflow where users can: 
+1. Define a task using visual/text prompts on a few frames.   
+2. Run an automated "batch inference" job over video streams/files to generate robust pseudo-labels (auto-annotation).   
+3. Export these labeled datasets into industry-standard formats (YOLO, COCO, CVAT) for external use.   
+4. Integrate directly with OTX to fine-tune lightweight models on the generated data. 
+
+**Expected outcomes:**
+* Datumaro Integration: Integration of the Datumaro library into the application backend dependencies.   
+* DatasetWriter Component: Implementation of a new `StreamWriter` in the pipeline that buffers frames and model predictions, converting them into Datumaro objects.   
+* Format Support: Capabilities to serialize the buffer into standard formats (YOLO, COCO, etc.) using Datumaro’s native exporters.   
+* UI Integration: A "Record/Export" control in the frontend to start/stop data capture and select the desired output format. 
+
+**Skills required/preferred:**
+
+
+**Mentors:**
+[Mikhail Pryakhin](https://github.com/mpryahin), [Eugene Liu](https://github.com/eugene123tw)
+
+**Size of project:**
+350 hours 
+
+**Difficulty:**
+Hard
+
+### 9. Synthetic Anomaly Generation
+
+**Short description:**
+Most unsupervised anomaly detection models (like PatchCore or Padim) are trained only on "normal" data. However, determining the anomaly threshold typically requires a labeled validation set containing both normal and anomalous images. This project aims to implement and benchmark a suite of State-of-the-Art (SOTA) Synthetic Anomaly Generation techniques within the `anomalib` framework. The goal is to create realistic, out-of-distribution samples that allow the model to automatically calibrate its decision threshold during the validation split, ensuring high performance in real-world deployments without requiring manual labeling.
+
+**Expected outcomes:**
+1. Literature Survey:
+Perform a comprehensive survey of synthetic anomaly methods, categorizing such as (left to the students):
+    * Heuristic/Procedural: Perlin noise (current Anomalib default), Fractal noise, etc.
+    * Feature-based: DRAEM (Discriminative Reconstruction), CutPaste, and MemSeg.
+    * Generative: Diffusion-based (AnomalyDiffusion) and GAN-based synthesis.
+2. Report:
+The student should deliver a detailed report on this study.
+3. Benchmarking Performance and Efficiency:
+Compare generation speed across PyTorch and OpenVINO. The solution should focus on resource economy and ideally run on CPU.
+4. Implementation:
+    * The best method from the study should be integrated into Anomalib. For example: an "on-the-fly" augmentation pipeline where synthetic anomalies are generated during the `val_dataloader` loop, avoiding the need for temporary disk storage.
+    * Focus on methods that capture "local" nature (scratches, holes, stains) rather than global style shifts.
+
+**Skills required/preferred:**
+* Deep Learning Frameworks: Proficiency in PyTorch, PyTorch Lightning, generative models (GANs/Diffusion).
+* Deployment: Basic understanding of OpenVINO for inference optimization.
+* Computer Vision: Experience with image processing (OpenCV, Albumentations).
+* Research Experience: Ability to read, implement, and benchmark academic papers.
+
+**Mentors:**
+
+
+**Size of project:**
+350 hours 
+
+**Difficulty:**
