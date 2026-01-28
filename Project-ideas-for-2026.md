@@ -304,34 +304,7 @@ The project involves extending the React-based frontend, the FastAPI backend, an
 **Difficulty:**
 Medium
 
-### 12. Hugging Face Transformer Integration for OTX
-
-**Short description:**
-This project aims to bridge OpenVINO Training Extensions (OTX) with the Hugging Face Transformers library. This integration will introduce a new "Hugging Face Transformer Backend" for OTX, allowing users to select any transformer-based model from the HF Hub and fine-tune it using OTX’s optimized training pipelines. The project also involves extending the OTX application's  web interface to allow users to browse the models, configure fine-tuning parameters, and monitor training progress through the UI.
-
-**Expected outcomes:**
-* OTX-Transformer Wrapper: Implementation of a new model template in OTX that wraps Hugging Face AutoModel and Trainer classes (for e.g.).
-* Frontend: Exposing these models to Application’s UI
-* Backend: FastAPI endpoints to handle model downloading, configuration validation, and asynchronous training job management.
-* OpenVINO and Torch AO Optimization: Seamless conversion of fine-tuned models to OpenVINO IR or Torch AO format for deployment.
-
-**Skills required/preferred:**
-* Python & Deep Learning: Strong experience with PyTorch and the Hugging Face Transformers/Accelerate libraries.
-* Frameworks: Familiarity with OTX.
-* Backend: Proficiency in FastAPI for building scalable ML service layers.
-* Frontend: Experience with React, TypeScript, and TanStack Query (formerly React Query).
-* Optimization: Basic knowledge of OpenVINO and model quantization (NNCF).
-
-**Mentors:**
-[Kirill Prokofiev](https://github.com/kprokofi), [Samet Akcay](https://github.com/samet-akcay)
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 13. leRobot policies integration into our new Robotics Framework
+### 12. leRobot policies integration into our new Robotics Framework
 
 **Short description:**
 The goal of the project is to add a compatibility layer that allows users to utilize policies from leRobot through our new Robotics framework interface. Policies wrapper with that layer should work as original Robotics Framework policies in most of the usecases (training, validation, inference) while being fully compatible with the original leRobot framework: leRobot users should be able to load and use them alongside with the original leRobot models.
@@ -354,7 +327,7 @@ The goal of the project is to add a compatibility layer that allows users to uti
 **Difficulty:**
 Medium
 
-### 14. Intelligent data collection for imitation learning into our new Robotics Framework
+### 13. Intelligent data collection for imitation learning into our new Robotics Framework
 
 **Short description:**
 This project aims to bring intelligent features to our Robotics Framework data collection process. Imitation learning assumes dataset for training consists of multiple episodes, and each of them demonstrates a successful solution for the task being solved. User collecting the dataset needs guidance to prevent learning on poorly recorded episodes. The goal is to provide that guidance and extra metrics which could help decide if there’s enough data to train on.
