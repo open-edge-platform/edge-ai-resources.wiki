@@ -228,9 +228,145 @@ Compare generation speed across PyTorch and OpenVINO. The solution should focus 
 * Research Experience: Ability to read, implement, and benchmark academic papers.
 
 **Mentors:**
-
+[Ashwin Vaidya](https://github.com/ashwinvaidya17), [Rajesh Gangireddy](https://github.com/rajeshgangireddy)
 
 **Size of project:**
 350 hours 
 
 **Difficulty:**
+Medium
+
+### 10. Multi-Camera Support for Anomalib
+
+**Short description:**
+Industrial anomaly detection often requires monitoring an object from multiple angles (e.g., top, side, and bottom views) simultaneously. This project aims to extend our application based on Anomalib to support multi-camera streams. The student will develop the infrastructure to either:
+1. Orchestrate parallel pipelines: Training and running inference on individual models per camera view.
+or
+2. Multimodal/Multi-view fusion: Stacking or concatenating images from different cameras and process by a single, unified anomaly detection model. 
+
+The project involves extending the React-based frontend, the FastAPI backend, and contributing new pipeline logic to the Anomalib library.
+
+Useful Resources:
+* https://github.com/open-edge-platform/anomalib/tree/main/src/anomalib/pipelines/tiled_ensemble
+* https://anomalib.readthedocs.io/en/latest/markdown/guides/reference/pipelines/index.html
+
+**Expected outcomes:**
+* UI Extensions: A multi-pane dashboard in Anomalib's application frontend using React and TanStack Query, etc. to manage configuration, live-view, and results for cameras.
+* Backend Support: Update FastAPI endpoints to handle multi-camera registration, state management, and asynchronous processing of multiple streams.
+* Anomalib Multi-Camera Pipeline: A new pipeline in Anomalib (similar to tiled_ensemble) that can aggregate results from multiple views or process a stacked input tensor.
+
+**Skills required/preferred:**
+* Frontend Development: Proficiency in React and TanStack Query for state management and UI components.
+* Backend Development: Strong experience with FastAPI and asynchronous Python.
+* Deep Learning: Understanding of CNNs and Transformers (e.g., how to modify input layers for stacked images or use ensemble methods).
+* Anomalib Architecture: Familiarity with Anomalib's pipeline structure and the tiled_ensemble logic.
+
+**Mentors:**
+[Mark S Redeman](https://github.com/MarkRedeman), [Ashwin Vaidya](https://github.com/ashwinvaidya17) 
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 11. Multi-Camera Support for OTX
+
+**Short description:**
+Industrial setup involves monitoring an object from multiple angles (e.g., top, side, and bottom views) simultaneously. This project aims to extend our application based on OpenVINO Training Extensions (OTX) to support multi-camera streams. The student will develop the infrastructure to either:
+1. Orchestrate parallel pipelines: Training and running inference on individual models per camera view.
+Or
+2. Multimodal/Multi-view fusion: Stacking or concatenating images from different cameras and process by a single, unified anomaly detection model. 
+
+The project involves extending the React-based frontend, the FastAPI backend, and contributing new pipeline logic to the OpenVINO Training Extension library.
+
+**Expected outcomes:**
+* UI Extensions: A multi-pane dashboard in OTX’s application using React and TanStack Query, etc. to manage configuration, live-view, and results for cameras.
+* Backend Support: Update FastAPI endpoints to handle multi-camera registration, state management, and asynchronous processing of multiple streams.
+* Multi-Camera Pipeline: A new pipeline that can aggregate results from multiple views or process a stacked input tensor.
+
+**Skills required/preferred:**
+* Frontend Development: Proficiency in React and TanStack Query for state management and UI components.
+* Backend Development: Strong experience with FastAPI and asynchronous Python.
+* Deep Learning: Understanding of CNNs and Transformers (e.g., how to modify input layers for stacked images or use ensemble methods).
+
+**Mentors:**
+[Leonardo Lai](https://github.com/leoll2), [Kirill Prokofiev](https://github.com/kprokofi)
+
+**Size of project:**
+350 hours 
+
+**Difficulty:**
+Medium
+
+### 12. Hugging Face Transformer Integration for OTX
+
+**Short description:**
+This project aims to bridge OpenVINO Training Extensions (OTX) with the Hugging Face Transformers library. This integration will introduce a new "Hugging Face Transformer Backend" for OTX, allowing users to select any transformer-based model from the HF Hub and fine-tune it using OTX’s optimized training pipelines. The project also involves extending the OTX application's  web interface to allow users to browse the models, configure fine-tuning parameters, and monitor training progress through the UI.
+
+**Expected outcomes:**
+* OTX-Transformer Wrapper: Implementation of a new model template in OTX that wraps Hugging Face AutoModel and Trainer classes (for e.g.).
+* Frontend: Exposing these models to Application’s UI
+* Backend: FastAPI endpoints to handle model downloading, configuration validation, and asynchronous training job management.
+* OpenVINO and Torch AO Optimization: Seamless conversion of fine-tuned models to OpenVINO IR or Torch AO format for deployment.
+
+**Skills required/preferred:**
+* Python & Deep Learning: Strong experience with PyTorch and the Hugging Face Transformers/Accelerate libraries.
+* Frameworks: Familiarity with OTX.
+* Backend: Proficiency in FastAPI for building scalable ML service layers.
+* Frontend: Experience with React, TypeScript, and TanStack Query (formerly React Query).
+* Optimization: Basic knowledge of OpenVINO and model quantization (NNCF).
+
+**Mentors:**
+[Kirill Prokofiev](https://github.com/kprokofi), [Samet Akcay](https://github.com/samet-akcay)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 13. leRobot policies integration into our new Robotics Framework
+
+**Short description:**
+The goal of the project is to add a compatibility layer that allows users to utilize policies from leRobot through our new Robotics framework interface. Policies wrapper with that layer should work as original Robotics Framework policies in most of the usecases (training, validation, inference) while being fully compatible with the original leRobot framework: leRobot users should be able to load and use them alongside with the original leRobot models.
+
+**Expected outcomes:**
+* A policy from leRobot can be trained via Robotics framework library
+* Evaluation and benchmarking in Robotics Framework work for policies from leRobot
+* A leRobot policy can be exported to a checkpoint compatible with the Robotics framework’s inference module.
+
+**Skills required/preferred:**
+* Python & Deep Learning: Strong experience with PyTorch and deep learning for computer vision and robotics.
+* Frameworks: Familiarity with leRobot framework.
+
+**Mentors:**
+[Vladislav Sovrasov](https://github.com/sovrasov), [Samet Akcay](https://github.com/samet-akcay)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 14. Intelligent data collection for imitation learning into our new Robotics Framework
+
+**Short description:**
+This project aims to bring intelligent features to our Robotics Framework data collection process. Imitation learning assumes dataset for training consists of multiple episodes, and each of them demonstrates a successful solution for the task being solved. User collecting the dataset needs guidance to prevent learning on poorly recorded episodes. The goal is to provide that guidance and extra metrics which could help decide if there’s enough data to train on.
+
+**Expected outcomes:**
+* Implemented approach allows the Robotics Framework to detect common mistakes arising during data capturing via teleoperation and to filter out defective dataset samples.
+* Add extended datasets statistics that directly or indirectly describe dataset quality and diversity.
+
+**Skills required/preferred:**
+* Python & Deep Learning: Strong experience with PyTorch and deep learning for computer vision and robotics.
+* Frameworks: Familiarity with leRobot or other imitation learning frameworks.
+
+**Mentors:**
+[Arend Jan Kramer](https://github.com/ArendJanKramer), [Vladislav Sovrasov](https://github.com/sovrasov), [Samet Akcay](https://github.com/samet-akcay)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
