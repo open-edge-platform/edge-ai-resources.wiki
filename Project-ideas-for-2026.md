@@ -404,7 +404,7 @@ Required: Agentic AI models, familiarity with development on Intel HW and integr
 Preferred: Familiarity with Intel OpenVINO, and AI models optimization
 
 **Mentors:**
-Hassnaa Moustafa, Gopi Krishna, Anand Bodas
+[Hassnaa Moustafa](https://github.com/hmoustaf), Gopi Krishna, Anand Bodas
 
 **Size of project:**
 175 or 350 hours (based on students’ availability, scope can be tuned)
@@ -430,7 +430,7 @@ Required: Media streaming, AI models, familiarity with development on Intel HW a
 Preferred: Familiarity with Intel OpenVINO, Intel SceneScape, and AI models optimization
 
 **Mentors:**
-Hassnaa Moustafa, Rob Watts
+[Hassnaa Moustafa](https://github.com/hmoustaf), Rob Watts
 
 **Size of project:**
 175 or 350 hours (based on students’ availability, scope can be tuned)
