@@ -141,7 +141,7 @@ Go programming, RPM package management, shell scripting, Docker, Linux system ad
 [Yock Gen Mah](https://github.com/yockgen), [Lishan Liu](https://github.com/liulis-sg)
 
 **Size of project:**
-250 hours 
+350 hours 
 
 **Difficulty:**
 Medium
