@@ -348,3 +348,41 @@ This project aims to bring intelligent features to our Robotics Framework data c
 
 **Difficulty:**
 Hard
+
+### 14. Object Detection Tracking Support for OTX
+
+**Short description:**
+Many real-world deployment scenarios require object detection with stable identities over time, commonly referred to as Multi-Object Tracking (MOT). Typical use cases include counting items on conveyor belts, monitoring moving assets, measuring dwell time within specific zones, and enabling reliable downstream logic that depends on consistent object IDs rather than frame-by-frame detections.
+This project introduces Multi-Object Tracking (MOT) capabilities into the OTX library with the following goals:
+* Seamlessly integrate with OTX’s design philosophy and align with existing object detection workflows, including APIs, configuration files, entities, and inference patterns.
+* Support OTX detection models (e.g., DETR-based, YOLO-based, and other OTX-supported detectors), treating tracking as a post-processing step applied to per-frame detection outputs.
+* Deliver a working proof-of-concept, including a comparison of well-established tracking algorithms in realistic scenarios.
+As part of the project, the student will implement and integrate a baseline MOT solution (such as ByteTrack or OC-SORT) and explore more advanced, SAM-2-inspired tracking concepts, including:
+* Decoupled detector–tracker design: the detector processes each frame independently, while the tracker is responsible for maintaining consistent object identities across frames.
+* Memory-based tracking mechanisms: maintaining a memory bank of object appearance features from previous frames to improve identity stability under occlusions and appearance variations.
+
+**Expected outcomes:**
+* OTX Tracking API: a supported tracking component integrated into OTX’s detection workflows, producing per-frame results with consistent `track_id` values.
+* Unified output format: a stable schema containing `frame_id`, `track_id`, `bbox`, `score`, `label`, plus optional track metadata (age, velocity, state).
+* Configurable tracking behavior: expose key knobs (association thresholds, track lifecycle, confidence gating, optional appearance/memory settings) consistent with OTX config patterns.
+* PoC and comparison report: evaluate multiple tracking baselines (e.g., ByteTrack / OC-SORT / BoT-SORT / DeepSORT-like) and a memory-bank variant inspired by SAM-2 concepts; document pros/cons and recommended defaults for OTX.
+* Inference integration: enable running tracking on videos / image sequences via OTX CLI in a way consistent with existing detection inference commands.
+* Tracking evaluation support: provide tooling to evaluate tracking quality on MOT-style annotations (e.g., IDF1, ID switches, MOTA where applicable) and document how to use it in OTX.
+* Documentation: user docs covering how to run tracking, tune parameters, and understand limitations.
+
+**Skills required/preferred:**
+* Python: Intermediate to advanced Python programming skills. Comfortable working with scientific Python libraries (NumPy, pandas) and reading/understanding existing codebases.
+* Computer Vision fundamentals: Understanding of object detection concepts (bounding boxes, IoU, confidence scores). Familiarity with tracking basics is helpful.
+* PyTorch basics: Experience with PyTorch tensors, basic operations, and working with model outputs.
+* Software engineering practices: Ability to write clean, documented code and basic unit tests. Willingness to learn from code reviews.
+* Bonus: Prior exposure to tracking algorithms (ByteTrack, DeepSORT, SORT) or video processing.
+* Bonus: Experience with deep learning frameworks or production ML systems.
+
+**Mentors:**
+[Kirill Prokofiev](https://github.com/kprokofi), [Leonardo Lai](https://github.com/leoll2)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
