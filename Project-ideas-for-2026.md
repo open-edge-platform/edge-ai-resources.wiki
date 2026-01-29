@@ -357,6 +357,7 @@ This project introduces Multi-Object Tracking (MOT) capabilities into the OTX li
 * Seamlessly integrate with OTX’s design philosophy and align with existing object detection workflows, including APIs, configuration files, entities, and inference patterns.
 * Support OTX detection models (e.g., DETR-based, YOLO-based, and other OTX-supported detectors), treating tracking as a post-processing step applied to per-frame detection outputs.
 * Deliver a working proof-of-concept, including a comparison of well-established tracking algorithms in realistic scenarios.
+
 As part of the project, the student will implement and integrate a baseline MOT solution (such as ByteTrack or OC-SORT) and explore more advanced, SAM-2-inspired tracking concepts, including:
 * Decoupled detector–tracker design: the detector processes each frame independently, while the tracker is responsible for maintaining consistent object identities across frames.
 * Memory-based tracking mechanisms: maintaining a memory bank of object appearance features from previous frames to improve identity stability under occlusions and appearance variations.
