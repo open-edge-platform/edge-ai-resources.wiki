@@ -391,7 +391,8 @@ Medium
 ### 15. Agentic AI for Predictive Maintenance of Cognitive Cities Critical Infrastructure
 
 **Short description:**
-Smart cities are evolving into cognitive cities powered by agentic AI, where critical infrastructure can sense, learn, detect issues, and make autonomous decisions. This enables early failure detection and predictive maintenance, reducing maintenance costs and preventing service disruptions.
+Smart cities are evolving into cognitive cities powered by agentic AI, where critical infrastructure can sense, learn, detect issues, and make autonomous decisions. This enables early failure detection and predictive maintenance, reducing maintenance costs and preventing service disruptions. 
+
 Intel Metro AI Suite release 26.0 provides an agentic Predictive Maintenance Pipeline for cognitive cities critical infrastructure (e.g., bridges, utilities, solar panels), using LLMs and VLMs optimized with OpenVINO to support applications across cognitive city use cases.
 This project aims to leverage this pipeline to build a sample application and validate it on Intel Core Ultra using open datasets.
 
@@ -437,3 +438,162 @@ Preferred: Familiarity with Intel OpenVINO, Intel SceneScape, and AI models opti
 
 **Difficulty:**
 Medium 
+
+### 17. Agentic GraphRAG
+
+**Short description:**
+A simple [chat-question-and-answer](https://github.com/open-edge-platform/edge-ai-libraries/tree/main/sample-applications/chat-question-and-answer) currently exists that relies on semantic similarity for information retrieval. This project aims to extend that application into an Agentic Retrieval-Augmented Generation (RAG) system using a Graph Vector Database, enabling relational reasoning in addition to semantic similarity.
+
+Public datasets (for example, [GraphRAG benchmarking datasets](https://github.com/microsoft/graphrag-benchmarking-datasets) and [VIINA](https://github.com/zhukovyuri/VIINA)) will be used. The solution should employ popular agentic frameworks and a GraphDB of the participant’s choice, aligned with mentor guidance. The approach should support extensibility to multimodal use cases. Models used must not exceed 13B parameters.
+
+**Expected outcomes:**
+* Extension of the existing ChatQnA application to an Agentic GraphRAG solution
+* Updated UI to support agentic workflows
+* Expanded documentation covering implementation details and benchmark results (including accuracy)
+* Deployable solution using Docker and Helm charts
+
+**Skills required/preferred:**
+* Deep Learning and Generative AI experience
+* Familiarity with popular open-source GenAI frameworks
+* Strong programming skills
+* Docker and Kubernetes experience
+* Experience on Intel platforms (Core Ultra preferred)
+* UI development experience
+
+**Mentors:**
+[Pankaj Singh](https://github.com/14pankaj), [Raghavendra Bhat](https://github.com/bharagha)
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 18. User Feedback–Led Fine-Tuning of Agentic GraphRAG
+
+**Short description:**
+This project builds on the Agentic GraphRAG topic by introducing user feedback–driven fine-tuning using mechanisms such as Thumbs Up / Thumbs Down on generated responses.
+
+Participants are free to choose one or more strategies, including:
+* Prompt tuning
+* Model fine-tuning
+* Knowledge graph updates
+* Embedding alignment
+All implementations must be based on the existing Agentic GraphRAG architecture
+
+**Expected outcomes:**
+* Integrated fine-tuning capability within Agentic GraphRAG
+* UI enhancements focused on usability and user experience
+
+**Skills required/preferred:**
+* Deep Learning and Generative AI experience
+* Familiarity with popular open-source GenAI frameworks
+* Strong programming skills
+* Docker and Kubernetes experience
+* Experience on Intel platforms (Core Ultra preferred)
+* UI development experience
+
+**Mentors:**
+[Pankaj Singh](https://github.com/14pankaj), [Krishna Murthi](https://github.com/krish918)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### 19. Tuning Tool for Balancing Performance vs. Accuracy in Video Summarization
+
+**Short description:**
+Video summarization accuracy is closely tied to compute and memory requirements. Higher accuracy typically demands more resources. This project aims to build a tuning tool that accepts a target accuracy for a given video and estimates the required compute and memory resources with over 80% confidence.
+
+Participants may propose multiple approaches, analyze their pros and cons, and choose one in collaboration with mentors. The project will extend the existing [video-search-and-summarization](https://github.com/open-edge-platform/edge-ai-libraries/tree/main/sample-applications/video-search-and-summarization) sample application and required microservices.
+
+**Expected outcomes:**
+* A tuning tool integrated into the OEP repository (edge-ai-libraries/tools)
+* Complete documentation and deployment assets
+* A user-friendly UI
+
+**Skills required/preferred:**
+* Deep Learning and GenAI experience
+* Open-source GenAI framework familiarity
+* Strong coding skills
+* Docker and Kubernetes experience
+* Intel platform experience (Core Ultra preferred)
+* UI development experience
+
+**Mentors:**
+[Krishna Murthi](https://github.com/krish918), [Vinod B](https://github.com/vkb1)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 20. Automated Video and Audio Redacting/Censorship Pipeline
+
+**Short description:**
+This project proposes a new sample application leveraging multiple Open Edge Platform (OEP) libraries and components (such as DL Streamer and audio transcription, VLM Serving etc.) to enable automated redacting, censorship or editing out portions of video or audio content.
+* Input: Video or audio (with defined size limits).
+* Processing:
+    * Pipeline processes and create transcripts of the video/audio. 
+    * The undesired part of the transcript. We define undesired to be as follows:
+        * Violent
+        * Abusive 
+        * Confidential - These parts need to be identified and deleted. With that, the corresponding segment/chunk in the video/audio should be impacted. An LLM based reasoning should be used here to identify the undesired part and proceed further.
+        * LLM Fine-tuning on such undesired content might be required if no such open-source models are available or sufficient.
+        * An easier version would be to manually identify the undesired content from the audio/video transcript.
+        * An even interesting version could be to use visual understanding of violence in case of videos - to decide on censoring instead of relying on audio transcripts to make the decision.
+* Output: Video or audio with censored, redacted or edited out part.
+
+**Expected outcomes:**
+A new sample application which allows users to provide video or audio as an input and automatically edits out audio or video content based on the transcript text or visual understanding based on defined criteria. 
+
+**Skills required/preferred:**
+* Audio/Video Codec Understanding
+* Basic understanding of popular 
+* Experience working with open-source Vision Models and Audio models 
+* UI or CLI Development Skills
+* Understanding of open-source LLMs and experience with deploying and getting inferences 
+* Fine-Tuning of LLMs
+* Understanding of build tools and deployments of an end-to-end application, espacially LLM based applications
+* Understanding of Microservices architecture - tradeoffs of microservices vs. Monoliths and some experience with building/deploying them. 
+
+**Mentors:**
+
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+### 21. Unified Web-based GUI Tool for Building and Deploying Sample Apps in Edge AI Suites
+
+**Short description:**
+Develop a containerized, web based orchestration and management interface that automatically discovers, introspects, and parses sample applications across the open edge platform/edge ai suites and open edge platform/edge ai libraries repositories. The platform will provide a unified control plane for inspecting application metadata, validating prerequisites, and building or deploying workloads using Docker Compose or single node k3s (Kubernetes).
+ 
+As the number of sample applications grows across domains such as manufacturing, retail, and metro, the lack of a centralized entry point introduces significant friction, requiring users to manually navigate scattered documentation to evaluate compatibility, resource requirements, and deployment steps. This tool addresses that gap by offering a single, coherent interface for application discovery and deployment lifecycle management.
+
+In addition, the system will instrument deployments to capture and report system level resource utilization metrics—including XPU, memory, and network I/O—providing comparative insights into pre  and post deployment resource consumption to aid performance analysis and capacity planning.
+
+**Expected outcomes:**
+* Support for end to end build and deployment workflows using Docker Compose and single node k3s, with centralized metadata inspection.
+* A user-friendly UI
+
+**Skills required/preferred:**
+* Strong coding skills
+* Docker and Kubernetes experience
+* Intel platform experience (Core Ultra preferred)
+* UI development experience (React JS)
+* Open-source GenAI framework familiarity
+
+**Mentors:**
+[Vinod B](https://github.com/vkb1), [Sathyendran Vellaisamy](https://github.com/sathyendranv)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
