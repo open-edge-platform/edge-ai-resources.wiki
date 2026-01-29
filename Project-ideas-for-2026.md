@@ -304,7 +304,7 @@ The project involves extending the React-based frontend, the FastAPI backend, an
 **Difficulty:**
 Medium
 
-### 12. leRobot policies integration for our new Robotics Framework
+### 12. leRobot policies integration into our new Robotics Framework
 
 **Short description:**
 The goal of the project is to add a compatibility layer that allows users to utilize policies from leRobot through our new Robotics framework interface. Policies wrapper with that layer should work as original Robotics Framework policies in most of the usecases (training, validation, inference) while being fully compatible with the original leRobot framework: leRobot users should be able to load and use them alongside with the original leRobot models.
@@ -325,9 +325,9 @@ The goal of the project is to add a compatibility layer that allows users to uti
 350 hours
 
 **Difficulty:**
-Hard
+Medium
 
-### 13. Intelligent data collection for imitation learning into our new Robotics Framework
+### 13. Intelligent data collection for imitation learning for our new Robotics Framework
 
 **Short description:**
 This project aims to bring intelligent features to our Robotics Framework data collection process. Imitation learning assumes dataset for training consists of multiple episodes, and each of them demonstrates a successful solution for the task being solved. User collecting the dataset needs guidance to prevent learning on poorly recorded episodes. The goal is to provide that guidance and extra metrics which could help decide if there’s enough data to train on.
@@ -347,4 +347,4 @@ This project aims to bring intelligent features to our Robotics Framework data c
 350 hours
 
 **Difficulty:**
-Medium
+Hard
