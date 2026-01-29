@@ -386,3 +386,53 @@ As part of the project, the student will implement and integrate a baseline MOT 
 
 **Difficulty:**
 Medium
+
+### 15. Agentic AI for Predictive Maintenance of Cognitive Cities Critical Infrastructure
+
+**Short description:**
+Smart cities are evolving into cognitive cities powered by agentic AI, where critical infrastructure can sense, learn, detect issues, and make autonomous decisions. This enables early failure detection and predictive maintenance, reducing maintenance costs and preventing service disruptions.
+Intel Metro AI Suite release 26.0 provides an agentic Predictive Maintenance Pipeline for cognitive cities critical infrastructure (e.g., bridges, utilities, solar panels), using LLMs and VLMs optimized with OpenVINO to support applications across cognitive city use cases.
+This project aims to leverage this pipeline to build a sample application and validate it on Intel Core Ultra using open datasets.
+
+**Expected outcomes:**
+Agentic AI-driven application for Predictive Maintenance for Cognitive Cities Critical Infrastructure
+
+**Skills required/preferred:**
+Required: Agentic AI models, familiarity with development on Intel HW and integrated AI accelerators, familiarity with building AI applications using open-source SW components 
+
+Preferred: Familiarity with Intel OpenVINO, and AI models optimization
+
+**Mentors:**
+Hassnaa Moustafa, Gopi Krishna, Anand Bodas
+
+**Size of project:**
+175 or 350 hours (based on students’ availability, scope can be tuned)
+
+**Difficulty:**
+Medium 
+
+### 16. Agentic AI for Predictive Maintenance of Cities Critical Infrastructure
+
+**Short description:**
+Digital twins for smart buildings are essential to cognitive cities, creating real time virtual replicas for buildings that enable continuous monitoring, predictive maintenance, energy optimization, and data sharing across city systems. This helps buildings operate more efficiently, detect issues earlier, and respond autonomously to changing conditions, making cognitive cities more resilient.
+
+Intel Metro AI Suite release 26.0 provides a modular pipeline that enables live data streaming from buildings, scene analytics, and situational awareness using AI models optimized with OpenVINO.
+
+This project aims to leverage this pipeline to build a sample application that addresses critical scenarios in smart buildings by using diverse AI models, and to validate it on Intel Core Ultra with open datasets.
+
+**Expected outcomes:**
+Digital Twin Sample Application for Smart Buildings with Visualization and Dashboard
+
+**Skills required/preferred:**
+Required: Media streaming, AI models, familiarity with development on Intel HW and integrated AI accelerators, familiarity with building AI applications using open-source SW components 
+
+Preferred: Familiarity with Intel OpenVINO, Intel SceneScape, and AI models optimization
+
+**Mentors:**
+Hassnaa Moustafa, Rob Watts
+
+**Size of project:**
+175 or 350 hours (based on students’ availability, scope can be tuned)
+
+**Difficulty:**
+Medium 
