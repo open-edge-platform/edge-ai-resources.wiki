@@ -665,3 +665,57 @@ Interactive kiosks in retail environments operate in noisy, high-traffic conditi
 
 **Difficulty:**
 Medium
+
+### 24. Edge Orchestrator Agentic AI Integration
+
+**Short description:**
+
+Improve the Edge Manageability Framework by adding an agentic AI component. The agentic AI would be responsible for taking a natural language query such as “onboard node <serial-number> and deploy wordpress on it” and generate a series of steps that would carry out those actions. It would evaluate the result and take corrective action if a step fails. The agentic interface should be presented in a visual manner, such as a dashboard. 
+
+**Expected outcomes:**
+* New dashboard pages and widgets, could be integrated into EMF or side-by-side in a native UI provided by Agentic AI toolset. 
+* Agentic AI backend 
+* Demonstrate three multi-step workflows, for example. 
+  * “Onboard an edge node and deploy an application” 
+  * “Look for broken applications and re-deploy them” 
+  * “Migrate applications from one region to another” 
+* Documentation and demo walkthrough 
+
+**Skills required/preferred:**
+Agentic AI, API integration, Go Programming, Optional Javascript/Typescript and UI design. 
+
+**Mentors:**
+[Scott Baker](github.com/scottmbaker), [Russel Callen](github.com/effndc) 
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### 24. AI-based Edge Node Diagnostic Tool
+
+**Short description:**
+
+Create a tool that evaluates logs and metrics from Edge nodes and identifies anomalies, suggesting the root cause of issues. For example, it could identify a workload that has run away consuming too many resources or identify problems with network issues. 
+
+**Expected outcomes:**
+* AI tool for edge node / log file analysis 
+* Retrieval of logs from opentelemetry-compatible endpoint 
+* Demonstrate three diagnostic results, such as 
+  * Excessive resource consumption / Resource exhaustion 
+  * Firewall misconfiguration / Network connectivity issue 
+  * Hardware device fault / Driver failure 
+* Tests and documentation 
+
+**Skills required/preferred:**
+Go, distributed systems, security practices, AI analysis
+
+**Mentors:**
+[Scott Baker](github.com/scottmbaker), [Russel Callen](github.com/effndc) 
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
