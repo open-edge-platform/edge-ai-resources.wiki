@@ -597,3 +597,71 @@ In addition, the system will instrument deployments to capture and report system
 
 **Difficulty:**
 Medium
+
+### 22. Real-Time Video Analytics for Retail Theft Detection and Prevention
+
+**Short description:**
+Store theft significantly impacts retailers' profitability, requiring advanced video analytics solutions to identify suspicious behavior and shoplifting activities. This project aims to build comprehensive video pipelines capable of detecting theft-related actions and gestures from staff and customers using surveillance cameras, staff body cameras, and specialist cameras across the store. The system must detect specific theft activities including consumption of food prior to checkout and suspicious behaviors such as concealing items, leaving the store without paying, employees removing security tags outside the checkout area, and staff leaving through emergency exits. The system will use Vision Language Models (VLMs) for scene understanding and contextual analysis, enabling contextual video retrieval based on specific queries (example: "Man with a white shirt between 2pm and 4pm" or "customer concealing item in coat pocket on Monday"). The entire pipeline must operate on edge computing infrastructure with real-time storage and replay capabilities.
+
+**Expected outcomes:**
+* Multi-camera video analytics pipeline for real-time theft detection
+* VLM integration for scene captioning and contextual video retrieval
+* Real-time detection of suspicious behaviors (concealing items, unpaid exits, tag removal)
+* Video storage system with replay capabilities and contextual search
+* Edge computing deployment with performance optimization
+* Comprehensive metrics including pipeline latency, VLM latency, throughput, and power consumption
+* System monitoring for memory, CPU, GPU, and NPU utilization
+
+**Skills required/preferred:**
+* Computer Vision and Deep Learning experience
+* Vision Language Models (VLMs) and multimodal AI
+* Video analytics and real-time processing
+* Edge computing and optimization techniques
+* Strong programming skills (Python)
+* Understanding of surveillance systems and video codecs
+* Docker and containerization experience
+* Intel platform experience (Core Ultra preferred)
+
+**Mentors:**
+
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### 23. Multi-Language Speech Recognition System for Noisy Retail Environments
+
+**Short description:**
+Interactive kiosks in retail environments operate in noisy, high-traffic conditions where robust audio processing is essential for effective customer assistance. This project focuses on building an optimized voice pipeline that reduces word error rates and improves speech interaction accuracy for self-service kiosks. The system must handle speech recognition, sentiment analysis, and speaker diarization while processing customer queries against a knowledge base. Additionally, the pipeline should integrate camera-based audience measurement and support multiple languages to serve diverse customer populations. The entire solution must operate efficiently on edge computing infrastructure with comprehensive performance monitoring.
+
+**Expected outcomes:**
+* Robust speech recognition pipeline optimized for noisy retail environments
+* Integrated sentiment analysis and speaker diarization capabilities
+* Multi-language support for diverse customer interactions
+* Customer query processing system with knowledge base integration
+* Camera integration for audience measurement and context awareness (people counting, queue management, engagement tracking, occupancy detection)
+* Performance optimization for edge deployment with low latency
+* Comprehensive metrics including word error rate, pipeline latency, and throughput
+* System monitoring for memory, CPU, GPU, and NPU utilization
+
+**Skills required/preferred:**
+* Speech Recognition and Audio Processing experience
+* Natural Language Processing and sentiment analysis
+* Multi-language speech systems development
+* Edge computing and real-time processing
+* Strong programming skills (Python, audio libraries)
+* Experience with speech recognition frameworks (Whisper, Wav2Vec, etc.)
+* Camera integration and computer vision basics
+* Docker and containerization experience
+* Intel platform experience (Core Ultra preferred)
+
+**Mentors:**
+
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
