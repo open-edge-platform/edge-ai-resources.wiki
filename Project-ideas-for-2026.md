@@ -623,7 +623,7 @@ Store theft significantly impacts retailers' profitability, requiring advanced v
 * Intel platform experience (Core Ultra preferred)
 
 **Mentors:**
-
+[Jitendra Kumar Saini](https://github.com/sainijit), [Sachin Sharma](https://github.com/sachinkaushik), [Avinash Reddy Palleti](https://github.com/avinash-palleti)
 
 **Size of project:**
 350 hours
@@ -658,7 +658,7 @@ Interactive kiosks in retail environments operate in noisy, high-traffic conditi
 * Intel platform experience (Core Ultra preferred)
 
 **Mentors:**
-
+[Jitendra Kumar Saini](https://github.com/sainijit), [Sachin Sharma](https://github.com/sachinkaushik), [Avinash Reddy Palleti](https://github.com/avinash-palleti)
 
 **Size of project:**
 350 hours
