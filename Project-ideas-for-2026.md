@@ -413,7 +413,7 @@ Preferred: Familiarity with Intel OpenVINO, and AI models optimization
 **Difficulty:**
 Medium 
 
-### 16. Agentic AI for Predictive Maintenance of Cities Critical Infrastructure
+### 16. Digital Twin for Smart Buildings with Situational Awareness
 
 **Short description:**
 Digital twins for smart buildings are essential to cognitive cities, creating real time virtual replicas for buildings that enable continuous monitoring, predictive maintenance, energy optimization, and data sharing across city systems. This helps buildings operate more efficiently, detect issues earlier, and respond autonomously to changing conditions, making cognitive cities more resilient.
