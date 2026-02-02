@@ -712,7 +712,7 @@ Create a tool that evaluates logs and metrics from Edge nodes and identifies ano
 Go, distributed systems, security practices, AI analysis
 
 **Mentors:**
-[Scott Baker](github.com/scottmbaker), [Russel Callen](github.com/effndc) 
+[Scott Baker](https://github.com/scottmbaker), [Russel Callen](https://github.com/effndc) 
 
 **Size of project:**
 350 hours
