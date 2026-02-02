@@ -720,28 +720,7 @@ Go, distributed systems, security practices, AI analysis
 **Difficulty:**
 Hard
 
-### 25. OpenVINO Profiling using VTune & GTPin
-
-**Short description:**
-
-Profiling AI model performance is a tedious and time-consuming task. Intel’s VTune provides great level of details at the high level as well as Intel’s GTPin tool provides kernel and instruction level details. This project focus on developing a GTPin plugin to find correlation between instruction level matrices and GPU stats, to identify the hotspots in the kernel and provide guidance on improving kernel level performance.
-
-**Expected outcomes:**
-Leverage Intel OpenVino & Intel tools with custom developed plugin to automatically identify bottlenecks in GPU kernels in LLM, VLM, VLA models
-
-**Skills required/preferred:**
-Strong in C/C++, GPU programming, GPU kernel, exposure to GPU profiling tools, AI SW execution pipeline, compiler experience is a plus
-
-**Mentors:**
-Selvakumar Panneer, Pramit Biswas
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Hard
-
-### 26. Real2Sim in Robotics
+### 25. Real2Sim in Robotics
 
 **Short description:**
 
