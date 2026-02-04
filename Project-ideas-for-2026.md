@@ -10,7 +10,7 @@ A high-performance collision detection module integrated into OCS2 using AVX2 in
 Advanced C++, familiarity with AVX2 SIMD intrinsic, understanding of collision detection algorithms (e.g., GJK, SAT), and basic knowledge of Model Predictive Control (MPC).
 
 **Mentors:**
-[Xian Wu](https://github.com/xwu2intel)
+[Xian Wu](https://github.com/xwu2intel), [Yu Yan](https://github.com/RoboticsYY)
 
 **Size of project:**
 350 hours
@@ -30,7 +30,7 @@ By optimizing a specific VLA model on Intel iGPU, figure out the bottle neck of 
 Understanding of graphics pipelines (GPU programming is a plus), DL basics, robotics
 
 **Mentors:**
-Na Cui
+[Na Cui](https://github.com/nacui-intel), [Baihe Liu](https://github.com/baihe-liu)
 
 **Size of project:**
 350 hours
