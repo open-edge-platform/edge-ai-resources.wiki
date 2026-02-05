@@ -431,7 +431,7 @@ Required: Media streaming, AI models, familiarity with development on Intel HW a
 Preferred: Familiarity with Intel OpenVINO, Intel SceneScape, and AI models optimization
 
 **Mentors:**
-[Hassnaa Moustafa](https://github.com/hmoustaf), Rob Watts
+[Hassnaa Moustafa](https://github.com/hmoustaf), [Rob Watts](https://github.com/rawatts10)
 
 **Size of project:**
 175 or 350 hours (based on students’ availability, scope can be tuned)
