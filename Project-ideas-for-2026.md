@@ -693,7 +693,7 @@ Agentic AI, API integration, Go Programming, Optional Javascript/Typescript and 
 **Difficulty:**
 Hard
 
-### 24. AI-based Edge Node Diagnostic Tool
+### 25. AI-based Edge Node Diagnostic Tool
 
 **Short description:**
 
@@ -720,7 +720,7 @@ Go, distributed systems, security practices, AI analysis
 **Difficulty:**
 Hard
 
-### 25. Real2Sim in Robotics
+### 26. Real2Sim in Robotics
 
 **Short description:**
 
