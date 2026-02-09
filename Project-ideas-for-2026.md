@@ -408,7 +408,7 @@ Preferred: Familiarity with Intel OpenVINO, and AI models optimization
 [Hassnaa Moustafa](https://github.com/hmoustaf), [Gopi Krishna](https://github.com/gopikrishnajha), [Anand Bodas](https://github.com/avbodas)
 
 **Size of project:**
-175 or 350 hours (based on students’ availability, scope can be tuned)
+175 hours
 
 **Difficulty:**
 Medium 
@@ -434,7 +434,7 @@ Preferred: Familiarity with Intel OpenVINO, Intel SceneScape, and AI models opti
 [Hassnaa Moustafa](https://github.com/hmoustaf), [Rob Watts](https://github.com/rawatts10)
 
 **Size of project:**
-175 or 350 hours (based on students’ availability, scope can be tuned)
+175 hours
 
 **Difficulty:**
 Medium 
