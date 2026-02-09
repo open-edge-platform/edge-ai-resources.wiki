@@ -16,7 +16,7 @@ Advanced C++, familiarity with AVX2 SIMD intrinsic, understanding of collision d
 350 hours
 
 **Difficulty:**
-Medium to hard
+Medium to Hard
 
 ### 2. Optimize a VLA model for embodied intelligence
 
@@ -36,7 +36,7 @@ Understanding of graphics pipelines (GPU programming is a plus), DL basics, robo
 350 hours
 
 **Difficulty:**
-Medium to hard
+Medium to Hard
 
 ### 3. Visualizing Intel Hardware Utilization for Edge AI Workloads
 
@@ -68,7 +68,7 @@ This aligns with the Open Edge Platform ecosystem’s goal of simplifying worklo
 **Difficulty:**
 Medium
 
-### 4. Scenescape tracking function optimization for ultra high density scenes
+### 4. SceneScape Tracking Function Optimization for Ultra High Density Scenes
 
 **Short description:**
 Intel SceneScape as an Open Edge Platform component, makes writing applications based on sensor data faster, easier and better by reaching beyond vision-based AI to realize spatial awareness through contextualization of multimodal sensor data in a common reference frame. It provides a collection of microservices, tools and supporting containers to quickly move from single sensor analytics to a multimodal aggregated scene view. The challenge is to implement fluent object tracking and analytics without lost tracks in ultra high density scenes.
@@ -146,7 +146,7 @@ Go programming, RPM package management, shell scripting, Docker, Linux system ad
 **Difficulty:**
 Medium
 
-### 7. AI-Powered Diagnostic Agent for edge devices
+### 7. AI-Powered Diagnostic Agent for Edge Devices
 
 **Short description:**
 When Edge AI deployments fail in the field, developers face a challenging debugging process—manually sifting through kernel logs, hardware diagnostics, and system journals to identify root causes. This project creates a command-line diagnostic agent for Edge Microvisor Toolkit (EMT) that brings AI-assisted troubleshooting directly to the edge device. The agent collects system, kernel, and hardware logs locally and uses on-device LLMs to provide log summarization, natural language Q&A, and root cause analysis—all without sending sensitive data off the device. By integrating with a knowledge base of known issues and solutions, the tool can match symptoms to documented fixes and suggest actionable remediation steps. The extensible architecture allows teams to add custom diagnostic checks and connect to issue trackers like GitHub Issues, building institutional knowledge over time.
@@ -304,7 +304,7 @@ The project involves extending the React-based frontend, the FastAPI backend, an
 **Difficulty:**
 Medium
 
-### 12. leRobot policies integration into our new Robotics Framework
+### 12. leRobot Policies Integration into Our New Robotics Framework
 
 **Short description:**
 The goal of the project is to add a compatibility layer that allows users to utilize policies from leRobot through our new Robotics framework interface. Policies wrapper with that layer should work as original Robotics Framework policies in most of the usecases (training, validation, inference) while being fully compatible with the original leRobot framework: leRobot users should be able to load and use them alongside with the original leRobot models.
@@ -327,7 +327,7 @@ The goal of the project is to add a compatibility layer that allows users to uti
 **Difficulty:**
 Medium
 
-### 13. Intelligent data collection for imitation learning for our new Robotics Framework
+### 13. Intelligent Data Collection for Imitation Learning for Our New Robotics Framework
 
 **Short description:**
 This project aims to bring intelligent features to our Robotics Framework data collection process. Imitation learning assumes dataset for training consists of multiple episodes, and each of them demonstrates a successful solution for the task being solved. User collecting the dataset needs guidance to prevent learning on poorly recorded episodes. The goal is to provide that guidance and extra metrics which could help decide if there’s enough data to train on.
@@ -567,7 +567,7 @@ A new sample application which allows users to provide video or audio as an inpu
 350 hours
 
 **Difficulty:**
-Medium to hard
+Medium to Hard
 
 ### 21. Unified Web-based GUI Tool for Building and Deploying Sample Apps in Edge AI Suites
 
