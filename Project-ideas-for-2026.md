@@ -494,7 +494,7 @@ All implementations must be based on the existing Agentic GraphRAG architecture
 * UI development experience
 
 **Mentors:**
-[Pankaj Singh](https://github.com/14pankaj), [Krishna Murthi](https://github.com/krish918)
+[Pankaj Singh](https://github.com/14pankaj), [Krishna Murti](https://github.com/krish918)
 
 **Size of project:**
 350 hours
