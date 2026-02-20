@@ -733,7 +733,7 @@ Showcase virtual robot (AMR, Humanoid) navigate to the instructed destination wi
 Python programming, Exposure to 3D visual representation (URDF, 3DGS etc), 3D reconstruction techniques, Hands on with Gazebo simulation, exposure to Colmap/Blender/Unreal3D is a plus.
 
 **Mentors:**
-[Mruthunjayya Mruthunjayya](https://github.com/mjay2016), [Selvakumar Panneer](https://github.com/selvapanneer)
+[Mrutunjayya Mrutunjayya](https://github.com/mjay2016), [Selvakumar Panneer](https://github.com/selvapanneer)
 
 **Size of project:**
 175 hours
