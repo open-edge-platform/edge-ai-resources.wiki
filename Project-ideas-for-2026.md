@@ -163,7 +163,7 @@ When Edge AI deployments fail in the field, developers face a challenging debugg
 Python, Linux system debugging, LLM experience (Llama, DistilBERT), LangChain framework
 
 **Mentors:** 
-[Lishan Liu](https://github.com/liulis-sg), [Peng Andy](https://github.com/andy-vm)
+[Lishan Liu](https://github.com/liulis-sg), [Andy Peng](https://github.com/andy-vm)
 
 **Size of project:** 
 350 hours
