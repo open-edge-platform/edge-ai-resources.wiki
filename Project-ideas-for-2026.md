@@ -523,7 +523,7 @@ Participants may propose multiple approaches, analyze their pros and cons, and c
 * UI development experience
 
 **Mentors:**
-[Krishna Murthi](https://github.com/krish918), [Vinod B](https://github.com/vkb1)
+[Krishna Murti](https://github.com/krish918), [Vinod B](https://github.com/vkb1)
 
 **Size of project:**
 350 hours
@@ -561,7 +561,7 @@ A new sample application which allows users to provide video or audio as an inpu
 * Understanding of Microservices architecture - tradeoffs of microservices vs. Monoliths and some experience with building/deploying them. 
 
 **Mentors:**
-[Krishna Murthi](https://github.com/krish918), [Pankaj Singh](https://github.com/14pankaj), [Raghavendra Bhat](https://github.com/bharagha)
+[Krishna Murti](https://github.com/krish918), [Pankaj Singh](https://github.com/14pankaj), [Raghavendra Bhat](https://github.com/bharagha)
 
 **Size of project:**
 350 hours
