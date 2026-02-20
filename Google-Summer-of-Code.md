@@ -1,6 +1,6 @@
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
-Take a look at our other organization ([OpenVINO Toolkit](https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code)) for more exciting projects.
+Take a look at our other organization ([OpenVINO Toolkit](https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code)) for other exciting projects.
 
 ## Announcements
 
