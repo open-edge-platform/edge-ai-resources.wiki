@@ -46,7 +46,7 @@ The proposal must be uploaded to the GSoC website **during the GSoC contributor 
 
 ## Project ideas for 2026
 
-All project ideas for 2026 can be found [here](https://github.com/open-edge-platform/edge-ai-resources/wiki/Project-ideas-for-2026).
+Unfortunately, Open Edge Platform hasn't been accepted for Google Summer of Code 2026.
 
 ## Contribution guidelines
 
