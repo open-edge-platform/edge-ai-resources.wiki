@@ -6,9 +6,9 @@ Here are papers on artificial intelligence, machine learning, edge computing, Op
 Toolkit & OS Image Composer](https://dl.acm.org/doi/10.1145/3769102.3774374), by Mats Agerstam
 and Beatriz Palmeiro, in SEC '25: Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing; Article No.: 33; https://doi.org/10.1145/3769102.3774374 | [Download PDF](https://github.com/user-attachments/files/24896539/generate-optimized-edge-stacks-with-the-edge-microvisor-toolkit-and-os-image-composer.pdf)
 
-* [Composing and Managing Custom OS Images for Performance, Scalability, and Security at the Edge (PDF)](https://github.com/user-attachments/files/22503833/os-image-composer-wp.pdf) 
-
 * [Edge Manageability Framework — Scalable, Secure Infrastructure Management for Edge AI](https://dl.acm.org/doi/10.1145/3769102.3774376), by Scott Baker and Beatriz Palmeiro, in SEC '25: Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing; Article No.: 29; https://doi.org/10.1145/3769102.3774376 | [Download PDF](https://github.com/user-attachments/files/24896543/edge-manageability-framework-scalable-secure-infrastructure-management-for-edge-ai.pdf)
+
+* [Composing and Managing Custom OS Images for Performance, Scalability, and Security at the Edge (PDF)](https://github.com/user-attachments/files/22503833/os-image-composer-wp.pdf) 
 
 
 
