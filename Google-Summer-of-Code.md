@@ -47,7 +47,8 @@ The proposal must be uploaded to the GSoC website **during the GSoC contributor 
 
 ## Project ideas for 2026
 
-Unfortunately, Open Edge Platform hasn't been accepted for Google Summer of Code 2026.
+**All projects related to the Open Edge Platform are under OpenVINO. Please, use the link below for more information:**
+**https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code**
 
 ## Contribution guidelines
 
