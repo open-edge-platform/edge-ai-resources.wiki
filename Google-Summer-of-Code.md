@@ -1,10 +1,11 @@
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
-Take a look at our other organization ([OpenVINO Toolkit](https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code)) for other exciting projects.
-
 ## Announcements
 
-Please subscribe [this discussion](https://github.com/orgs/open-edge-platform/discussions/2) and check it regularly for important announcements. 
+**All projects related to the Open Edge Platform are under OpenVINO. Please, use the link below for more information:**
+**https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code**
+
+Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/33737) and check it regularly for important announcements. All discussions are happening under the [GSoC category](https://github.com/openvinotoolkit/openvino/discussions/categories/google-summer-of-code).
 
 ## Prerequisite task
 
@@ -85,9 +86,9 @@ If you're unfamiliar with git and GitHub, check out this [blog](https://medium.c
 
 ## Contact us
 
-1. Open Open Edge Platform [discussions tab](https://github.com/orgs/open-edge-platform/discussions)
-2. Start [a new discussion](https://github.com/orgs/open-edge-platform/discussions/new/choose) by pushing the green button (if you cannot see the button, it means you're not logged in)
-3. Select a "Google Summer of Code" category
+1. Open OpenVINO [discussions tab](https://github.com/openvinotoolkit/openvino/discussions)
+2. Start [a new discussion](https://github.com/openvinotoolkit/openvino/discussions/new/choose) by pushing the green button (if you cannot see the button, it means you're not logged in)
+3. Select a "Google Summer of Code" category and add the "gsoc" label
 4. Ask your question (please be aware everything you post there is publicly available)
 5. Tag the mentor to whom you address your question (the mentors are specified for all project ideas)
 
