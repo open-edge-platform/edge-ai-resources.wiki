@@ -48,7 +48,7 @@ The proposal must be uploaded to the GSoC website **during the GSoC contributor 
 ## Project ideas for 2026
 
 **All projects related to the Open Edge Platform are under OpenVINO. Please, use the link below for more information:**
-**https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code**
+**https://github.com/openvinotoolkit/openvino/wiki/Project-ideas-for-2026**
 
 ## Contribution guidelines
 
